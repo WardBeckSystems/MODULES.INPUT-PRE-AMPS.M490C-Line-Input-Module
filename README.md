@@ -16,6 +16,8 @@ Ward-Beck Systems M490C, 1978|11. Wiki page: [M490C on WBSps.ca](https://wardbec
 
 **On the WBSps forum (2006|39 - 2014|47):** [5 topics](FORUM.md): what owners and technicians said about it.
 
+**For sale:** [1 listing](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
+
 ## Specifications
 
 From the technical data sheet: [1978 - M490C - 004.jpg](MANUALS/1978%20-%20M490C%20-%20004.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
